@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Neutrals */
+  --color-bg: #05070B;
+  --color-bg-elevated: #0D1117;
+  --color-surface-soft: #141B24;
+  --color-border-subtle: #222B36;
+  --color-border-strong: #2F3A45;
+  --color-divider: #1D2630;
+
+  --color-text-primary: #F5F7FA;
+  --color-text-secondary: #A7B3C4;
+  --color-text-muted: #6B7481;
+
+  /* Brand */
+  --color-accent: #21C1AE;
+  --color-accent-strong: #19A18E;
+  --color-accent-soft: rgba(33, 193, 174, 0.16);
+
+  --color-warm: #F5A623;
+  --color-warm-soft: rgba(245, 166, 35, 0.16);
+
+  /* Semantic */
+  --color-success: #3DD68C;
+  --color-success-soft: rgba(61, 214, 140, 0.16);
+  --color-warning: #F5A623;
+  --color-warning-soft: rgba(245, 166, 35, 0.16);
+  --color-danger: #FF5C5C;
+  --color-danger-soft: rgba(255, 92, 92, 0.16);
+  --color-info: #4CA3FF;
+  --color-info-soft: rgba(76, 163, 255, 0.16);
+
+  /* Overlays */
+  --color-overlay-soft: rgba(0, 0, 0, 0.24);
+  --color-overlay-strong: rgba(0, 0, 0, 0.48);
+
+  /* Radius */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 40px;
+  --space-8: 48px;
+  --space-9: 64px;
+  --space-10: 80px;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--color-text-primary);
+  background: var(--color-bg);
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
